@@ -1,0 +1,20 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Large model matrix (>100MB GitHub limit)
+similarity.npy
+
+# Raw datasets (optional - remove if you want to upload the CSVs)
+tmdb_5000_movies.csv
+tmdb_5000_credits.csv
+
+# OS files
+.DS_Store
+Thumbs.db
